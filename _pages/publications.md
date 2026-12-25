@@ -113,10 +113,10 @@ Script to match mz's to the HMDB database.
 
 ## Other
 
-_[Blog post]_ **Claire Duvallet**. "[A Well-Kept Secret for Finding a Job post-PhD](https://gradadmissions.mit.edu/blog/well-kept-secret-finding-job-post-phd)." _MIT Graduate Admissions blog_ (2020).
+_[Blog post]_ **Claire Duvallet**. "[A Well-Kept Secret for Finding a Job post-PhD](https://oge.mit.edu/a-well-kept-secret-for-finding-a-job-post-phd/)." _MIT Graduate Admissions blog_ (2020).
 
 
-_[Blog post]_ **Claire Duvallet**. "[Learning to Engage in Deep Conversations](https://gradadmissions.mit.edu/blog/learning-engage-deep-conversations)." _MIT Graduate Admissions blog_ (2018).
+_[Blog post]_ **Claire Duvallet**. "[Learning to Engage in Deep Conversations](https://oge.mit.edu/learning-to-engage-in-deep-conversations/)." _MIT Graduate Admissions blog_ (2018).
 
 _[Resource]_ **Claire Duvallet** and Monika Avello. "[Graduate student support resources flowchart.](/files/2018-04-01-Grad-Support-Flowchart-MIT-Digital.pdf )" I and another student on [iREFS](http://refs.mit.edu/irefs/) created this flowchart to help graduate students find support at MIT.
 
